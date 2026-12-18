@@ -30,7 +30,7 @@ let experience = [
   {
     role: "Project Coordinator – Digital Egypt Cubs Initiative (Part-time)",
     org: "EYouth",
-    period: "May 2026 – Present",
+    period: "May 2026 – October 2026",
     meta: "Sohag, Egypt · Training Operations",
     points: [
       "تنسيق العمليات اليومية للتدريب ودعم تنفيذ أنشطة مبادرة أشبال مصر الرقمية التابعة لوزارة الاتصالات وتكنولوجيا المعلومات (MCIT).",
